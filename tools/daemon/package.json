@@ -1,0 +1,8 @@
+{
+  "name": "cs2markettracker-daemon",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "better-sqlite3": "^12.8.0"
+  }
+}
